@@ -32,8 +32,8 @@ title_separator          : "-"
 subtitle                 : # site tagline that appears below site title in masthead
 name                     : "Sasha Petrenko"
 description              : "Homepage of Dr. Sasha Petrenko, research assistant professor of computer engineering, machine learning researcher, and aerospace engineer."
-url                      : "https://ap6yc.github.io/" # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
-baseurl                  : # the subpath of your site, e.g. "/blog"
+url                      : "https://ap6yc.github.io" # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
+baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "AP6YC/AP6YC.github.io" # GitHub username/repo-name e.g. "mmistakes/minimal-mistakes"
 teaser                   : "assets/icons/lambda-512.png" # path of fallback teaser image, e.g. "/assets/images/500x300.png"
 logo                     : "assets/icons/lambda-128.png" # path of logo image to display in the masthead, e.g. "/assets/images/88x88.png"
@@ -235,12 +235,13 @@ sass:
 # Outputting
 permalink: /:categories/:title/
 paginate: 5 # amount of posts to show
-paginate_path: /_posts/page:num/
+paginate_path: /posts/page:num/
 timezone: # https://en.wikipedia.org/wiki/List_of_tz_database_time_zones
 
 
 # Plugins (previously gems:)
 plugins:
+  - jekyll-redirect-from
   - jekyll-paginate
   - jekyll-sitemap
   - jekyll-gist
@@ -249,6 +250,7 @@ plugins:
 
 # mimic GitHub Pages with --safe
 whitelist:
+  - jekyll-redirect-from
   - jekyll-paginate
   - jekyll-sitemap
   - jekyll-gist

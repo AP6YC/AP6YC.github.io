@@ -10,6 +10,29 @@ Local serve:
 bundle exec jekyll serve
 ```
 
+Use the Ruby version in `.ruby-version` and run `bundle install` before the
+first build. CI uses the same Ruby version and `Gemfile.lock` dependencies.
+
+## Routing and deployment
+
+- `index.md` owns `/`.
+- `posts/index.html` owns `/posts/`, with five posts per page and subsequent
+  pages at `/posts/page2/`, `/posts/page3/`, etc. Keep this file as HTML and
+  do not add a `permalink`: Jekyll pagination depends on its location.
+- `/blog/` redirects to `/posts/`. Individual post URLs remain unchanged.
+- Categories and tags remain available at `/categories/` and `/tags/`.
+
+The `Build and deploy Jekyll` workflow builds pull requests targeting `main`.
+Pushes to `main` also deploy to GitHub Pages; manual runs deploy only when
+run on `main`. Pull requests have read-only permissions and do not deploy.
+The repository's Pages source must be set to **GitHub Actions**.
+
+To check a production build locally:
+
+```shell
+JEKYLL_ENV=production bundle exec jekyll build --trace
+```
+
 Track existing files with LFS (after adding to gitattributes):
 
 ```shell
