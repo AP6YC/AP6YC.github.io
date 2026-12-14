@@ -1,0 +1,56 @@
+---
+- title: 'AdaptiveResonance.jl: A Julia Implementation of Adaptive Resonance Theory
+    (ART) Algorithms'
+  authors: Sasha Petrenko and Donald C. Wunsch
+  year: 2022
+  venue: Journal of Open Source Software, 7(73), 3671
+  status: Journal article
+  links:
+  - - DOI
+    - https://doi.org/10.21105/joss.03671
+  - - Code
+    - https://github.com/AP6YC/AdaptiveResonance.jl
+  bibtex: |-
+    @article{Petrenko2022ART,
+      author = {Sasha Petrenko and Donald C. Wunsch},
+      title = {AdaptiveResonance.jl: A Julia Implementation of Adaptive Resonance Theory (ART) Algorithms},
+      journal = {Journal of Open Source Software},
+      year = {2022},
+      volume = {7},
+      number = {73},
+      pages = {3671},
+      doi = {10.21105/joss.03671}
+    }
+- title: 'ClusterValidityIndices.jl: Batch and Incremental Metrics for Unsupervised
+    Learning'
+  authors: Sasha Petrenko and Donald C. Wunsch
+  year: 2022
+  venue: Journal of Open Source Software, 7(79), 3527
+  status: Journal article
+  links:
+  - - DOI
+    - https://doi.org/10.21105/joss.03527
+  - - Code
+    - https://github.com/AP6YC/ClusterValidityIndices.jl
+  bibtex: |-
+    @article{Petrenko2022CVI,
+      author = {Sasha Petrenko and Donald C. Wunsch},
+      title = {ClusterValidityIndices.jl: Batch and Incremental Metrics for Unsupervised Learning},
+      journal = {Journal of Open Source Software},
+      year = {2022},
+      volume = {7},
+      number = {79},
+      pages = {3527},
+      doi = {10.21105/joss.03527}
+    }
+- title: 'Meta-iCVIs: Ensemble Validity Metrics for Concise Labeling of Correct, Under-
+    or Over-Partitioning in Streaming Clustering'
+  authors: Niklas Melton, Sasha Petrenko, and Donald Wunsch
+  year: 2022
+  venue: TechRxiv
+  status: Preprint
+  links:
+  - - Preprint
+    - https://doi.org/10.36227/techrxiv.21685214
+  - - Code
+    - https://github.com/AP6YC/MetaICVI.jl

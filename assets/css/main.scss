@@ -15,3 +15,61 @@ img + em {
     text-align: center;
     padding: 10px 20px;
 }
+
+// Shared presentation for the landing page and project catalogue.
+.landing-intro {
+  font-size: 1.5em;
+  line-height: 1.4;
+  max-width: 38em;
+}
+.landing-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5em;
+}
+.work-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+  gap: 1.5em;
+  margin: 1.5em 0;
+}
+.work-card {
+  padding: 1.25em;
+  border: 1px solid $border-color;
+  border-radius: 0.4em;
+  min-width: 0;
+  scroll-margin-top: 2em;
+}
+.work-card__image {
+  width: 100%;
+  height: 140px;
+  object-fit: contain;
+  margin-bottom: 1em;
+}
+.page__content .work-card h3,
+.page__content .recent-writing h3 {
+  margin-top: 0.25em;
+}
+.work-card__kind {
+  font-size: 0.85em;
+  margin-bottom: 0.5em;
+}
+.page__content .work-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5em 1em;
+  list-style: none;
+  padding: 0;
+}
+.work-links li { margin: 0; }
+.publication-entry,
+.recent-writing article {
+  padding-bottom: 1.5em;
+  margin-bottom: 1.5em;
+  border-bottom: 1px solid $border-color;
+}
+.publication-entry summary {
+  cursor: pointer;
+  text-decoration: underline;
+  padding: 0.5em 0;
+}

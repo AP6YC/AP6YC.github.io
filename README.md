@@ -63,3 +63,28 @@ Font Awesome icons:
 - https://www.flaticon.com/free-icon/lambda_6008188
 - https://www.flaticon.com/free-icon/lambda_6170353
 - https://www.flaticon.com/free-icon/book_2436729
+
+## Site structure and content
+
+- **Home** (`index.md`): a brief introduction, selected projects, and the three
+  newest posts. This is the starting point for new visitors.
+- **Projects** (`_pages/projects.md`): an evergreen catalogue of software and
+  learning resources. Edit `_data/projects.yml` to update project descriptions,
+  contributions, images, and links. Set `featured: true` to feature a project on
+  Home; keep the selection to about three entries. Project IDs provide stable
+  anchors shared by the landing page and catalogue.
+- **Publications** (`_pages/publications.md`): selected journal articles,
+  preprints, conference research, and book work. Structured citations are in
+  `_data/publications.yml`; conference and book context live in the page.
+- **Blog** (`posts/index.html`): the chronological post archive at `/posts/`.
+  Categories and tags are accessible here rather than in the main navigation.
+- **About / CV** (`_pages/about.md`): the detailed professional profile, with
+  research, education, experience, mentoring, talks, and contact information.
+  Add verified appointment dates, degree institutions/dates, and further CV
+  items here as they become available. The current page is a selected profile,
+  not a claim to be a complete CV.
+
+Keep Home focused on orientation and discovery; put career detail in About / CV.
+Project and publication pages describe the lasting work, while blog posts tell
+its story over time. Existing post URLs are retained when work is featured in
+these new sections.

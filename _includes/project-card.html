@@ -1,0 +1,14 @@
+<article class="work-card" id="{{ include.project.id }}">
+  {% if include.project.image %}<img class="work-card__image" src="{{ include.project.image | relative_url }}" alt="" loading="lazy">{% endif %}
+  <p class="work-card__kind">{{ include.project.kind | escape }}</p>
+  <h3>{{ include.project.title | escape }}</h3>
+  <p>{{ include.project.summary | escape }}</p>
+  {% unless include.compact %}<p><strong>My contribution:</strong> {{ include.project.contribution | escape }}</p>{% endunless %}
+  <ul class="work-links" aria-label="Links for {{ include.project.title | escape }}">
+    {% if include.compact %}
+    <li><a href="{{ '/projects/' | relative_url }}#{{ include.project.id }}">Explore project</a></li>
+    {% else %}
+    {% for link in include.project.links %}<li><a href="{{ link[1] | relative_url }}">{{ link[0] | escape }}</a></li>{% endfor %}
+    {% endif %}
+  </ul>
+</article>

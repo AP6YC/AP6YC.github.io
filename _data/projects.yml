@@ -1,0 +1,76 @@
+---
+- id: adaptive-resonance
+  title: AdaptiveResonance.jl
+  kind: Julia · Machine learning
+  summary: Adaptive Resonance Theory algorithms for learning and clustering in Julia.
+  contribution: Creator and principal developer.
+  featured: true
+  image: "/assets/posts/art-header.png"
+  links:
+  - - Project Story
+    - "/software/AdaptiveResonance/"
+  - - Code
+    - https://github.com/AP6YC/AdaptiveResonance.jl
+  - - Documentation
+    - https://ap6yc.github.io/AdaptiveResonance.jl/dev/
+  - - Paper
+    - https://doi.org/10.21105/joss.03671
+- id: cluster-validity
+  title: ClusterValidityIndices.jl
+  kind: Julia · Clustering
+  summary: Batch and incremental metrics for evaluating clustering without a supervisory
+    signal.
+  contribution: Creator and principal developer.
+  featured: true
+  image: "/assets/posts/cvi-header.png"
+  links:
+  - - Project Story
+    - "/software/ClusterValidityIndices/"
+  - - Code
+    - https://github.com/AP6YC/ClusterValidityIndices.jl
+  - - Documentation
+    - https://ap6yc.github.io/ClusterValidityIndices.jl/dev/
+  - - Paper
+    - https://doi.org/10.21105/joss.03527
+- id: art-book
+  title: The ART Book Online
+  kind: Book companion · Education
+  summary: Hands-on notebooks and exercises exploring Adaptive Resonance Theory algorithms
+    and applications.
+  contribution: Companion material for my book in development.
+  featured: true
+  image: "/assets/posts/book.png"
+  links:
+  - - Explore the notebooks
+    - https://art-book-online.github.io
+  - - Background
+    - "/papers/art-book-online/"
+- id: metaicvi
+  title: MetaICVI.jl
+  kind: Julia · Streaming clustering
+  summary: A Julia implementation of Meta-iCVIs for identifying correct, under-, and
+    over-partitioning in streaming clustering.
+  contribution: Julia implementation and coauthored research.
+  featured: false
+  image: "/assets/posts/clustering.png"
+  links:
+  - - Project Story
+    - "/software/MetaICVI/"
+  - - Code
+    - https://github.com/AP6YC/MetaICVI.jl
+  - - Documentation
+    - https://ap6yc.github.io/MetaICVI.jl/dev/
+- id: rocketeer
+  title: Rocketeer.jl
+  kind: Julia · Time series
+  summary: A Julia implementation of the ROCKET method for time series classification.
+  contribution: Implementation of the method developed by the original ROCKET authors.
+  featured: false
+  image: "/assets/posts/rocketeer-header.png"
+  links:
+  - - Project Story
+    - "/software/Rocketeer/"
+  - - Code
+    - https://github.com/AP6YC/Rocketeer.jl
+  - - Documentation
+    - https://ap6yc.github.io/Rocketeer.jl/dev/
