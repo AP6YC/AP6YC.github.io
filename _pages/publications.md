@@ -28,9 +28,9 @@ Selected research in Adaptive Resonance Theory, clustering, and machine learning
 
 Three accepted papers, described in my [conference announcement]({{ '/conferences/WCCI-2026/' | relative_url }}). The links below point to the submitted manuscripts.
 
-- **[BinaryFuzzyART](https://linklings.s3.amazonaws.com/organizations/WCCI/wcci2026/submissions/stype114/KASoa-ijcnn_pap4984s2.pdf):** algorithm research with first author Niklas Melton.
-- **[BFAMod](https://linklings.s3.amazonaws.com/organizations/WCCI/wcci2026/submissions/stype114/Sg4K5-ijcnn_pap4702s2.pdf):** a hardware implementation developed with undergraduate researchers on a hybrid FPGA–CPU–GPU architecture.
-- **[FuzzyARTMAP adversarial robustness](https://linklings.s3.amazonaws.com/organizations/WCCI/wcci2026/submissions/stype114/a9Cc3-ijcnn_pap4655s2.pdf):** research into robustness under adversarial learning scenarios.
+- **[BinaryFuzzyART](https://ieeexplore.ieee.org/document/11728455):** derivation of the Binary FuzzyART algorithm.
+- **[BFAMod](https://ieeexplore.ieee.org/document/11729973):** a hardware implementation developed with undergraduate researchers on a hybrid FPGA–CPU–GPU architecture implementing Binary FuzzyART.
+- **[FuzzyARTMAP adversarial robustness](https://ieeexplore.ieee.org/document/11728414):** research into robustness under adversarial learning scenarios of FuzzyARTMAP.
 
 ## Book in development
 
