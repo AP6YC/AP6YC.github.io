@@ -12,7 +12,7 @@ Welcome to the homepage of Dr. Sasha Petrenko, research assistant professor at t
 I have a Ph.D. in Computer Engineering and a background in Aerospace Engineering.
 My work spans lifelong machine learning, Adaptive Resonance Theory, and clustering.
 
-<p class="landing-actions"><a class="btn btn--primary" href="{{ '/projects/' | relative_url }}">Projects</a> <a class="btn" href="{{ '/publications/' | relative_url }}">Publications</a> <a class="btn" href="{{ '/about/' | relative_url }}">About Me / CV</a></p>
+<p class="landing-actions"><a class="btn btn--primary" href="{{ '/projects/' | relative_url }}">Projects</a> <a class="btn" href="{{ '/publications/' | relative_url }}">Publications</a> <a class="btn" href="{{ '/about/' | relative_url }}">About Me / CV</a> <a class="btn" href="{{ '/assets/cv/cv.pdf' | relative_url }}">View CV (PDF)</a> <a class="btn" href="{{ '/assets/cv/cv.pdf' | relative_url }}" download="Sasha-Petrenko-CV.pdf">Download CV</a></p>
 
 ## Selected Work
 

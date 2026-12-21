@@ -13,6 +13,8 @@ My background is in machine learning, computer engineering, and aerospace engine
 
 This page is a selected professional profile. My [projects]({{ '/projects/' | relative_url }}) and [publications]({{ '/publications/' | relative_url }}) provide more detail on the work itself.
 
+<p class="landing-actions"><a class="btn btn--primary" href="{{ '/assets/cv/cv.pdf' | relative_url }}">View CV (PDF)</a> <a class="btn" href="{{ '/assets/cv/cv.pdf' | relative_url }}" download="Sasha-Petrenko-CV.pdf">Download CV</a></p>
+
 ## Research Focus
 
 I study Adaptive Resonance Theory (ART) neural networks, deep learning, clustering, cluster validation metrics, and multimodal lifelong machine learning for computer vision. I am interested in both the algorithms and the practical tools that make them available to other researchers.
