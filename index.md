@@ -1,7 +1,7 @@
 ---
 title: "Dr. Sasha Petrenko"
 layout: single
-author_profile: false
+author_profile: true
 classes: wide
 excerpt: "Machine learning researcher, research assistant professor, and aerospace engineer at Missouri S&T."
 ---
